@@ -21,7 +21,8 @@ mvn clean deploy
 ```bash
 (check existing tags)
 mvn clean
-mvn release:prepare -Darguments=-Dgpg.passphrase="My\ passphrase"
+mvn release:prepare -Dgpg.passphrase=********  -Psonatype-oss-release
+
 mvn release:perform -Psonatype-oss-release
 ```
 
