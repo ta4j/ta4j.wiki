@@ -15,7 +15,6 @@
   * **Contributors**
     * [[Found a bug?]]
     * [[How to contribute]]
-    * [[XLS Testing]]
 
   * **Miscellaneous**
     * [[Related projects]]
