@@ -13,7 +13,7 @@
     * [[Usage examples]]
 
   * **Contributors**
-    * [[Found a bug?]]
+    * [[Found a bug]]
     * [[How to contribute]]
 
   * **Miscellaneous**
