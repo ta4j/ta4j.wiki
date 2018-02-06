@@ -14,11 +14,11 @@
 
   * **Contributors**
     * [[Found a bug]]
+    * [[Branching model]]
     * [[How to contribute]]
     * [[XLS Testing]]
 
-  * **Snapshot Develop**
-    * [[Using Snapshots]]
+  * **Snapshot**
     * [[Num]]
 
   * **Miscellaneous**
