@@ -17,6 +17,10 @@
     * [[How to contribute]]
     * [[XLS Testing]]
 
+  * **Snapshot Develop**
+    * [[Using Snapshots]]
+    * [[Num]]
+
   * **Miscellaneous**
     * [[Related projects]]
     * [[Alternative libraries]]
