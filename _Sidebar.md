@@ -18,7 +18,7 @@
     * [[How to contribute]]
     * [[XLS Testing]]
 
-  * **Snapshot**
+  * **Snapshot features**
     * [[Num]]
 
   * **Miscellaneous**
