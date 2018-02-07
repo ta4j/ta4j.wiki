@@ -18,6 +18,9 @@
     * [[How to contribute]]
     * [[XLS Testing]]
 
+  * **Snapshot**
+    * [[Num]]
+
   * **Miscellaneous**
     * [[Related projects]]
     * [[Alternative libraries]]

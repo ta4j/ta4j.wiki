@@ -24,8 +24,7 @@ The SNAPSHOT version contains all fixes, enhancements and new features that have
 
 Please note that a SNAPSHOT version can be changed in any way at any time.
 
-<sub>
-* see also http://nvie.com/posts/a-successful-git-branching-model/
+See also:
+* http://nvie.com/posts/a-successful-git-branching-model/
 * https://help.github.com/articles/about-pull-requests/
 * https://help.github.com/articles/fork-a-repo/
-<sub>
