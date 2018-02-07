@@ -26,7 +26,7 @@ The output will be `0.0999999999999999998` witch is not equal to 0.1. This is no
 The [right way](https://stackoverflow.com/questions/8148684/what-is-the-best-data-type-to-use-for-money-in-java-app) to solve this problem is to use `BigDecimal`, `int` or `long` for monetary calculations. **It doesn't mean though that doubles can never be used for that purpose.** Based of the fact that indicator just use monetary values as input but further calculations and results do not have a monetary dimension, Double's 53 significant bits (~16 decimal digits) are usually good enough for things that merely require accuracy.
 **You have to know your application and you should study your goals and inform yourself about which kind of data type implementation works best for you.**
 
-###BigDecimalNum
+### BigDecimalNum
 The `BigDecimalNum` implementation of `Num` uses [BigDecimal](https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html) as delgate and can represent any decimal value exact up to 32 decimal places. It can be used to do highly accurate calculations and to work with crypto currencies which representation needs a lot of decimal places. It is the default `Num` implementation if you create a `BaseTimeSeries`. For some purposes that requier very fast or a lot calculations you could notice a performance bottleneck due to this implementation of `Num`
 
 ```
@@ -35,7 +35,7 @@ TimeSeries series_2 = BaseTimeSeries.SeriesBuilder.withNumType(BigDecimalNum::va
 ```
 
 
-###DoubleNum
+### DoubleNum
 
 After having found out the disadvanteges about`DoubleNum`, please note that it can give your Ta4j application a heavy performance boost. You can create a `BaseTimeSeries` using `DoubleNum` as follows:
 ```
