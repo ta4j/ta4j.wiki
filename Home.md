@@ -1,3 +1,3 @@
 ### Wiki moved
 
-The wiki has been moved to [wiki](https://ta4j.github.io/ta4j-wiki/) (https://ta4j.github.io/ta4j-wiki/)
+The wiki has been moved to [http://www.ta4j.org](http://www.ta4j.org)
